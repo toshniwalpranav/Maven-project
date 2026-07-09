@@ -176,6 +176,7 @@ public class mavenproject2 {
 			.keyUp(Keys.SHIFT).sendKeys("selenium").perform();
 			
 			driver.get("https://google.com");
+			driver.get("https://www.makemytrip.com/");
 			
 	}
 
