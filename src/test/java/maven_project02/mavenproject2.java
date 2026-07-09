@@ -177,6 +177,7 @@ public class mavenproject2 {
 			
 			driver.get("https://google.com");
 			driver.get("https://www.makemytrip.com/");
+			driver.get("driver.get(\"https://www.makemytrip.com/\");");
 			
 	}
 
